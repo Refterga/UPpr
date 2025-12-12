@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Платформа для организации онлайн-мероприятий" />
+    <title>Онлайн-мероприятия</title>
+    <script>
+      // Полифил для process (нужен для simple-peer)
+      if (typeof process === 'undefined') {
+        window.process = { env: {} };
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>Вам нужно включить JavaScript для работы этого приложения.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
+

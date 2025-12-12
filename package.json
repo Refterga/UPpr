@@ -1,0 +1,28 @@
+{
+  "name": "online-events-platform",
+  "version": "1.0.0",
+  "description": "Web service for organizing online events with video conferencing and voting",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "webrtc",
+    "video-conference",
+    "online-events",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "firebase": "^12.6.0",
+    "winston": "^3.18.3"
+  }
+}

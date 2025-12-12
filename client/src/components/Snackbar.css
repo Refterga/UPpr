@@ -1,0 +1,77 @@
+.snackbar {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #323232;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 4px;
+  box-shadow: 0 3px 5px -1px rgba(0,0,0,.2), 0 6px 10px 0 rgba(0,0,0,.14), 0 1px 18px 0 rgba(0,0,0,.12);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 10000;
+  min-width: 288px;
+  max-width: 568px;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateX(-50%) translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+}
+
+.snackbar-error {
+  background: #d32f2f;
+}
+
+.snackbar-success {
+  background: #388e3c;
+}
+
+.snackbar-info {
+  background: #1976d2;
+}
+
+.snackbar-message {
+  flex: 1;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.snackbar-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.snackbar-close:hover {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .snackbar {
+    left: 16px;
+    right: 16px;
+    transform: none;
+    min-width: auto;
+  }
+}
+

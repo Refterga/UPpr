@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Правила для файлов комнат
+    match /roomFiles/{fileId} {
+      // Чтение: любой может читать файлы своей комнаты
+      allow read: if request.auth != null;
+      
+      // Создание: только авторизованные пользователи
+      allow create: if request.auth != null
+                    && request.resource.data.roomId is string
+                    && request.resource.data.fileName is string
+                    && request.resource.data.uploadedBy is string;
+      
+      // Обновление: только автор файла
+      allow update: if request.auth != null
+                    && resource.data.uploadedBy == request.auth.uid;
+      
+      // Удаление: только автор файла
+      allow delete: if request.auth != null
+                    && resource.data.uploadedBy == request.auth.uid;
+    }
+  }
+}
+

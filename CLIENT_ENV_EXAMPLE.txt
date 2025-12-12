@@ -1,0 +1,12 @@
+# Скопируйте это в файл client/.env
+
+REACT_APP_SERVER_URL=http://192.168.0.15:5000
+
+# Firebase Configuration (скопируйте из Firebase Console)
+REACT_APP_FIREBASE_API_KEY=AIzaSyCjDd0obDH850dm1Ei4SY2n9sQBEy9YDY0
+REACT_APP_FIREBASE_AUTH_DOMAIN=stream-c2caf.firebaseapp.com
+REACT_APP_FIREBASE_PROJECT_ID=stream-c2caf
+REACT_APP_FIREBASE_STORAGE_BUCKET=stream-c2caf.firebasestorage.app
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=43748835686
+REACT_APP_FIREBASE_APP_ID=1:43748835686:web:6ae6de77cd745e2f91c8a7
+
